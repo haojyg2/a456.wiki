@@ -7,9 +7,9 @@ Welcome to the e wiki!
 
 **本站固定域名:https://git.io/haojyg2**
 
-### [聚缘阁代理501电脑版隆重推出](https://gitlab.com/juyuange/2/-/raw/master/jyg501.rar)2021/2/11
+### [聚缘阁代理安卓j325增强翻墙版隆重推出](https://gitlab.com/juyuange/2/-/raw/master/j3025.apk)2021/3/25
 
-### [聚缘阁代理安卓1009版隆重推出](https://gitlab.com/juyuange/2/-/raw/master/jyg1009.apk)2020/10/9
+### [聚缘阁代理电脑j325增强翻墙版隆重推出](https://gitlab.com/juyuange/2/-/raw/master/j325dn.rar)2021/3/25
 
 
 ***
