@@ -20,9 +20,9 @@ Welcome to the e wiki!
 
 
 
-### [聚缘阁禁闻导航](http://hao.2we2.gq/2)
+### [聚缘阁禁闻导航](http://8u.crrt5.cf/2)
 
-### [动态网加密入口](http://y7.c33e.ml/d2/rree/e3334g)
+### [动态网加密入口](http://y7.c33e.ml/d2/raae/e3334g)
 
 ### [新唐人高速入口](http://y7.c33e.ml/d2/rree/e5g)
 
