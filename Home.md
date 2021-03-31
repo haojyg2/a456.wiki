@@ -20,7 +20,7 @@ Welcome to the e wiki!
 
 
 
-### [聚缘阁禁闻导航](http://8u.crrt5.cf/2)
+### [聚缘阁禁闻导航](http://r3.2we2.ga/2)
 
 ### [动态网加密入口](http://y7.c33e.ml/d2/raae/e3334g)
 
