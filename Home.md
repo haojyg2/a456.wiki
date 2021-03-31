@@ -22,17 +22,17 @@ Welcome to the e wiki!
 
 ### [聚缘阁禁闻导航](http://at.gaher.tk/2)
 
-### [动态网加密入口](http://y7.c33e.ml/d2/raae/e3334g)
+### [动态网加密入口](http://y7.c33e.ml/d2/eee/e3334w)
 
-### [新唐人高速入口](http://y7.c33e.ml/d2/rree/e5g)
+### [新唐人高速入口](http://y7.c33e.ml/d2/eee/w5g)
 
-### [大纪元高速入口](http://y7.c33e.ml/d2/rree/e7g)
+### [大纪元高速入口](http://y7.c33e.ml/d2/rrr/w7g)
 
-### [明慧网高速入口](http://y7.c33e.ml/d2/rree/e3g)
+### [明慧网高速入口](http://y7.c33e.ml/d2/fff/w3g)
 
-### [退党网高速入口](http://y7.c33e.ml/d2/rree/e8g)
+### [退党网高速入口](http://y7.c33e.ml/d2/vvv/w8g)
 
-### [禁闻网高速入口](http://y7.c33e.ml/d2/rree/e16g)
+### [禁闻网高速入口](http://y7.c33e.ml/d2/bbb/e16w)
 
 ***
 
