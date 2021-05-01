@@ -24,9 +24,9 @@ Welcome to the e wiki!
 
 ### [动态网加密入口](http://er.caaw2.tk/2/567/e3334w)
 
-### [新唐人高速入口](http://er.caaw2.tk/2/667/w5g)
+### [新唐人高速入口](http://er.caaw2.tk/x4/667/w5g)
 
-### [大纪元高速入口](http://er.caaw2.tk/2/776/w7g)
+### [大纪元高速入口](http://er.caaw2.tk/x4/776/w7g)
 
 ### [明慧网高速入口](http://er.caaw2.tk/2/554/w3g)
 
