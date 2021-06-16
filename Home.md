@@ -20,7 +20,7 @@ Welcome to the e wiki!
 
 
 
-### [聚缘阁禁闻导航](http://1254.top.topadserver.com/1)
+### [聚缘阁禁闻导航](http://d32.artp2.cf/1)
 
 ### [动态网加密入口](http://er.caaw2.tk/a1/5667/b33554w)
 
