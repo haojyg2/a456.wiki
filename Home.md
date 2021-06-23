@@ -19,20 +19,19 @@ Welcome to the e wiki!
 
 
 
-
 ### [聚缘阁禁闻导航](http://d32.artp2.cf/1)
 
-### [动态网加密入口](http://er.caaw2.tk/a1/5667/b33554w)
+### [动态网加密入口](https://tzs.bransw.com/a1/hao/e444t)
 
-### [新唐人高速入口](http://er.caaw2.tk/a1/6676/w5b)
+### [新唐人高速入口](https://tzs.bransw.com/a1/hao/e5t)
 
-### [大纪元高速入口](http://er.caaw2.tk/a1/7676/w7g)
+### [大纪元高速入口](https://tzs.bransw.com/a1/hao/e7t)
 
-### [明慧网高速入口](http://er.caaw2.tk/a1/7554/b3g)
+### [明慧网高速入口](https://tzs.bransw.com/a1/hao/e3t)
 
-### [退党网高速入口](http://er.caaw2.tk/a1/4467/b8g)
+### [退党网高速入口](https://tzs.bransw.com/a1/hao/e8t)
 
-### [禁闻网高速入口](http://er.caaw2.tk/a1/6674/e16b)
+### [禁闻网高速入口](https://tzs.bransw.com/a1/hao/e16t)
 
 ***
 
