@@ -16,22 +16,23 @@ Welcome to the e wiki!
 
 一键点击 轻松翻墙
 
-### [聚缘阁视频网](http://1h.v2553.xyz/tv)
+### [聚缘阁视频网](http://tz.wiminin.be/tv)
 
 
-### [聚缘阁禁闻导航](http://y2.pwlew.gq/dh1)
+### [聚缘阁禁闻导航](http://tz.wiminin.be/dh1)
 
-### [动态网加密入口](http://1h.v2553.xyz/a1/hao/e444t)
 
-### [新唐人高速入口](http://1h.v2553.xyz/a1/hao/e5t)
+### [动态网加密入口](http://tz.wiminin.be/a1/zzz/f444t)
 
-### [大纪元高速入口](http://1h.v2553.xyz/a1/hao/e7t)
+### [新唐人高速入口](http://tz.wiminin.be/a1/zzz/f5t)
 
-### [明慧网高速入口](http://1h.v2553.xyz/a1/hao/e3t)
+### [大纪元高速入口](http://tz.wiminin.be/a1/zzz/f7t)
 
-### [退党网高速入口](http://1h.v2553.xyz/a1/hao/e8t)
+### [明慧网高速入口](http://tz.wiminin.be/a1/zzz/f3t)
 
-### [禁闻网高速入口](http://1h.v2553.xyz/a1/hao/e16t)
+### [退党网高速入口](http://tz.wiminin.be/a1/zzz/f8t)
+
+### [禁闻网高速入口](http://tz.wiminin.be/a1/zzz/e16f)
 
 ***
 
