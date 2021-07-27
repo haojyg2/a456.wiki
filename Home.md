@@ -16,23 +16,23 @@ Welcome to the e wiki!
 
 一键点击 轻松翻墙
 
-### [聚缘阁视频网](http://t77.af.arndthoffmann.de/tv)
+### [聚缘阁视频网](http://t77.a6a.aractor.com/tv)
 
 
-### [聚缘阁禁闻导航](http://t77.af.arndthoffmann.de/dh1)
+### [聚缘阁禁闻导航](http://t77.a6a.aractor.com/dh1)
 
 
-### [动态网加密入口](http://w77.af.arndthoffmann.de/a2/zzz/f444t)
+### [动态网加密入口](http://w77.a6a.aractor.com/a2/zzz/f444t)
 
-### [新唐人高速入口](http://t55.af.arndthoffmann.de/a2/zzz/f5t)
+### [新唐人高速入口](http://t55.a6a.aractor.com/a2/zzz/f5t)
 
-### [大纪元高速入口](http://t76.af.arndthoffmann.de/a2/zzz/f7t)
+### [大纪元高速入口](http://t76.a6a.aractor.com/a2/zzz/f7t)
 
-### [明慧网高速入口](http://t477.af.arndthoffmann.de/a2/zzz/f3t)
+### [明慧网高速入口](http://t477.a6a.aractor.com/a2/zzz/f3t)
 
-### [退党网高速入口](http://t2yy.af.arndthoffmann.de/a2/zzz/f8t)
+### [退党网高速入口](http://t2yy.a6a.aractor.com/a2/zzz/f8t)
 
-### [禁闻网高速入口](http://t9955.af.arndthoffmann.de/a2/zzz/e16f)
+### [禁闻网高速入口](http://t9955.a6a.aractor.com/a2/zzz/e16f)
 
 ***
 
