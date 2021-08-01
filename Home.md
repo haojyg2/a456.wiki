@@ -16,10 +16,10 @@ Welcome to the e wiki!
 
 一键点击 轻松翻墙
 
-### [聚缘阁视频网](http://eee4.d2.djcbenjamin.com/tv)
+### [聚缘阁视频网](http://b2.brightpearlhk.org/v)
 
 
-### [聚缘阁禁闻导航](http://s33a7.d2.djcbenjamin.com/dh1)
+### [聚缘阁禁闻导航](http://b2.brightpearlhk.org/h1)
 
 
 ### [动态网加密入口](http://b2.brightpearlhk.org/2/zzz/f444t)
