@@ -16,23 +16,23 @@ Welcome to the e wiki!
 
 一键点击 轻松翻墙
 
-### [聚缘阁视频网](http://b2.brightpearlhk.org/v)
+### [聚缘阁视频网](http://br1.as2.afengenharia.com/tv)
+
+### [聚缘阁禁闻导航](http://ba1.as2.afengenharia.com/h1)
+
+### [动态网加密入口](http://bw1.as2.afengenharia.com/a61/hao/e555f)
+
+### [新唐人高速入口](http://be1.as2.afengenharia.com/a61/hao/e5f)
+
+### [大纪元高速入口](http://b331.as2.afengenharia.com/a61/yyy/f7t)
+
+### [明慧网高速入口](http://bee21.as2.afengenharia.com/a61/ooo/f3t)
+
+### [退党网高速入口](http://b1eee.as2.afengenharia.com/a61/uuu/f8t)
+
+### [禁闻网高速入口](http://bnnn1.as2.afengenharia.com/a61/ppp/e16f)
 
 
-### [聚缘阁禁闻导航](http://b2.brightpearlhk.org/h1)
-
-
-### [动态网加密入口](http://b2.brightpearlhk.org/2/zzz/f444t)
-
-### [新唐人高速入口](http://b2.brightpearlhk.org/2/zzz/f5t)
-
-### [大纪元高速入口](http://b2.brightpearlhk.org/2/zzz/f7t)
-
-### [明慧网高速入口](http://b2.brightpearlhk.org/2/zzz/f3t)
-
-### [退党网高速入口](http://b2.brightpearlhk.org/2/zzz/f8t)
-
-### [禁闻网高速入口](http://b2.brightpearlhk.org/2/zzz/e16f)
 
 ***
 
