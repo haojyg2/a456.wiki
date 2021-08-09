@@ -16,21 +16,21 @@ Welcome to the e wiki!
 
 一键点击 轻松翻墙
 
-### [聚缘阁视频网](http://br1.as2.afengenharia.com/tv)
+### [聚缘阁视频网](http://b6665.k888a.kalbany.net/tv)
 
-### [聚缘阁禁闻导航](http://ba1.as2.afengenharia.com/h1)
+### [聚缘阁禁闻导航](http://33441.k888a.kalbany.net/h1)
 
-### [动态网加密入口](http://bw1121.k888a.kalbany.net/a61/hao/e555f)
+### [动态网加密入口](http://b9997.k888a.kalbany.net/a61/hao/e555f)
 
-### [新唐人高速入口](http://be1333.k888a.kalbany.net/a61/hao/e5f)
+### [新唐人高速入口](http://b99997.k888a.kalbany.net/a61/hao/e5f)
 
-### [大纪元高速入口](http://bfff1.k888a.kalbany.net/a61/yyy/f7t)
+### [大纪元高速入口](http://b6667.k888a.kalbany.net/a61/yyy/f7t)
 
-### [明慧网高速入口](http://be331.k888a.kalbany.net/a61/ooo/f3t)
+### [明慧网高速入口](http://b9994.k888a.kalbany.net/a61/ooo/f3t)
 
-### [退党网高速入口](http://b1ee55e.k888a.kalbany.net/a61/uuu/f8t)
+### [退党网高速入口](http://b3334.k888a.kalbany.net/a61/uuu/f8t)
 
-### [禁闻网高速入口](http://99991.k888a.kalbany.net/a61/ppp/e16f)
+### [禁闻网高速入口](http://92221.k888a.kalbany.net/a61/ppp/e16f)
 
 
 
