@@ -16,21 +16,19 @@ Welcome to the e wiki!
 
 一键点击 轻松翻墙
 
-### [聚缘阁视频网](http://m1m.medicontrolrex.com/tv)
 
-### [聚缘阁禁闻导航](http://m1m.medicontrolrex.com/h1)
 
-### [动态网加密入口](http://m1m.medicontrolrex.com/hao/e555f)
+### [动态网加密入口](http://bbsa.blackevil.de/hao/e555f)
 
-### [新唐人高速入口](http://m1m.medicontrolrex.com/hao/e5f)
+### [新唐人高速入口](http://bbsa.blackevil.de/hao/e5f)
 
-### [大纪元高速入口](http://m1m.medicontrolrex.com/yyy/f7t)
+### [大纪元高速入口](http://bbsa.blackevil.de/yyy/f7t)
 
-### [明慧网高速入口](http://m1m.medicontrolrex.com/ooo/f3t)
+### [明慧网高速入口](http://bbsa.blackevil.de/ooo/f3t)
 
-### [退党网高速入口](http://m1m.medicontrolrex.com/uuu/f8t)
+### [退党网高速入口](http://bbsa.blackevil.de/uuu/f8t)
 
-### [禁闻网高速入口](http://m1m.medicontrolrex.com/ppp/e16f)
+### [禁闻网高速入口](http://bbsa.blackevil.de/ppp/e16f)
 
 
 
