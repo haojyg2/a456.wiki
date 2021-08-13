@@ -18,17 +18,17 @@ Welcome to the e wiki!
 
 
 
-### [动态网加密入口](http://bbsa.blackevil.de/hao/e555f)
+### [动态网加密入口](https://tiny-rain-7112.fei99.workers.dev/hao/e555f)
 
-### [新唐人高速入口](http://bbsa.blackevil.de/hao/e5f)
+### [新唐人高速入口](https://tiny-rain-7112.fei99.workers.dev/hao/e5f)
 
-### [大纪元高速入口](http://bbsa.blackevil.de/yyy/f7t)
+### [大纪元高速入口](https://tiny-rain-7112.fei99.workers.dev/yyy/f7t)
 
-### [明慧网高速入口](http://bbsa.blackevil.de/ooo/f3t)
+### [明慧网高速入口](https://tiny-rain-7112.fei99.workers.dev/ooo/f3t)
 
-### [退党网高速入口](http://bbsa.blackevil.de/uuu/f8t)
+### [退党网高速入口](https://tiny-rain-7112.fei99.workers.dev/uuu/f8t)
 
-### [禁闻网高速入口](http://bbsa.blackevil.de/ppp/e16f)
+### [禁闻网高速入口](https://tiny-rain-7112.fei99.workers.dev/ppp/e16f)
 
 
 
