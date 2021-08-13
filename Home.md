@@ -16,7 +16,7 @@ Welcome to the e wiki!
 
 一键点击 轻松翻墙
 
-
+### [聚缘阁视频网](https://holy-moon-51d2.254oij.workers.dev)
 
 ### [动态网加密入口](https://tiny-rain-7112.fei99.workers.dev/hao/e555f)
 
