@@ -16,9 +16,7 @@ Welcome to the e wiki!
 
 一键点击 轻松翻墙
 
-### [聚缘阁视频网站](https://nameless-frog-617a.qarfew.workers.dev/)
 
-### [聚缘阁禁闻导航](https://cool-band-2473.qarfew.workers.dev/)
 
 ### [动态网加密入口](https://flat-darkness-98e9.dawew3.workers.dev/aaae/y555f)
 
