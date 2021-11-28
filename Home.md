@@ -16,6 +16,7 @@ Welcome to the e wiki!
 
 一键点击 轻松翻墙
 
+### [聚缘阁禁闻导航](http://d2.aewb5.cf)
 
 ### [动态网加密入口](http://haoj1.fawwa.buzz/ayyy/y555f)
 
@@ -27,7 +28,7 @@ Welcome to the e wiki!
 
 ### [退党网高速入口](http://haoj1.fawwa.buzz/hhkk/y8t)
 
-### [禁闻网高速入口](http://haoj1.fawwa.buzz/hhhc/y16f)
+### [看中国高速入口](http://haoj1.fawwa.buzz/hhhc/y11f)
 
 
 
