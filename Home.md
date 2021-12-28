@@ -16,17 +16,17 @@ Welcome to the e wiki!
 
 一键点击 轻松翻墙
 
-### [聚缘阁禁闻导航](http://37779.eloop.elogs.com.au/aooaa/e333r)
+### [聚缘阁禁闻导航](https://a1.zwoa3.ga/aooaa/e333r)
 
-### [动态网加密入口](http://36999e.eloop.elogs.com.au/araa/e333r)
+### [动态网加密入口](https://a1.zwoa3.ga/araa/e333r)
 
-### [新唐人高速入口](http://364333.eloop.elogs.com.au/aaa/e5t)
+### [新唐人高速入口](https://a1.zwoa3.ga/aaa/e5t)
 
-### [大纪元高速入口](http://36uuu8.eloop.elogs.com.au/aaea/e7t)
+### [大纪元高速入口](https://a1.zwoa3.ga/aaea/e7t)
 
-### [明慧网高速入口](http://32223.eloop.elogs.com.au/aaua/e3t)
+### [明慧网高速入口](https://a1.zwoa3.ga/aaua/e3t)
 
-### [退党网高速入口](http://3668899.eloop.elogs.com.au/auuaa/e8t)
+### [退党网高速入口](https://a1.zwoa3.ga/auuaa/e8t)
 
 
 
