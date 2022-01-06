@@ -16,17 +16,17 @@ Welcome to the e wiki!
 
 一键点击 轻松翻墙
 
-### [聚缘阁禁闻导航](https://a1.zwoa3.ga/aooaa/e333r)
+### [聚缘阁禁闻导航](https://r5.v2553.xyz/aooaa/e333r)
 
-### [动态网加密入口](https://a1.zwoa3.ga/araa/e333r)
+### [动态网加密入口](https://r5.v2553.xyz/araa/e333r)
 
-### [新唐人高速入口](https://a1.zwoa3.ga/aaa/e5t)
+### [新唐人高速入口](https://r5.v2553.xyz/aaa/e5t)
 
-### [大纪元高速入口](https://a1.zwoa3.ga/aaea/e7t)
+### [大纪元高速入口](https://r5.v2553.xyz/aaea/e7t)
 
-### [明慧网高速入口](https://a1.zwoa3.ga/aaua/e3t)
+### [明慧网高速入口](https://r5.v2553.xyz/aaua/e3t)
 
-### [退党网高速入口](https://a1.zwoa3.ga/auuaa/e8t)
+### [退党网高速入口](https://r5.v2553.xyz/auuaa/e8t)
 
 
 
