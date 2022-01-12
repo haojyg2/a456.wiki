@@ -16,18 +16,21 @@ Welcome to the e wiki!
 
 一键点击 轻松翻墙
 
-### [聚缘阁禁闻导航](https://hao2.glne2.gq/aooaa/e333r)
+### [动态网加密入口](https://hao.guut.cf/afff/n333r)
 
-### [动态网加密入口](https://hao2.glne2.gq/araa/e333r)
+### [无界网加密入口](https://hao.guut.cf/afff/n12r)
 
-### [新唐人高速入口](https://hao2.glne2.gq/aaa/e5t)
+### [新唐人高速入口](https://hao.guut.cf/mmmg/e5n)
 
-### [大纪元高速入口](https://hao2.glne2.gq/aaea/e7t)
+### [大纪元高速入口](https://hao.guut.cf/yyyyy/e7n)
 
-### [明慧网高速入口](https://hao2.glne2.gq/aaua/e3t)
+### [明慧网高速入口](https://hao.guut.cf/aakkk/e3m)
 
-### [退党网高速入口](https://hao2.glne2.gq/auuaa/e8t)
+### [阿波罗高速入口](https://hao.guut.cf/aakkk/e13m)
 
+### [看中国高速入口](https://hao.guut.cf/aakkk/e11m)
+
+### [美国之音高速入口](https://hao.guut.cf/aakkk/e18m)
 
 
 
