@@ -22,19 +22,23 @@ Welcome to the e wiki!
 
 ### [无界网加密入口](https://58.iooza6.tk/afff/n12r)
 
-### [新唐人高速入口](https://58.iooza6.tk/mmmg/e5n)
+### [动态网加密入口](https://h8.aaooe.cf/jyg/e444r)
 
-### [大纪元高速入口](https://58.iooza6.tk/yyyyy/e7n)
+### [无界网加密入口](https://h8.aaooe.cf/afff/n12r)
 
-### [退党网高速入口](https://58.iooza6.tk/aakkk/e8m)
+### [新唐人高速入口](https://h8.aaooe.cf/mmmg/e5n)
 
-### [明慧网高速入口](https://58.iooza6.tk/aakkk/e3m)
+### [大纪元高速入口](https://h8.aaooe.cf/yyyyy/e7n)
 
-### [阿波罗高速入口](https://58.iooza6.tk/aakkk/e13m)
+### [退党网高速入口](https://h8.aaooe.cf/aakkk/e8m)
 
-### [看中国高速入口](https://58.iooza6.tk/aakkk/e11m)
+### [明慧网高速入口](https://h8.aaooe.cf/aakkk/e3m)
 
-### [美国之音高速入口](https://58.iooza6.tk/aakkk/e18m)
+### [阿波罗高速入口](https://h8.aaooe.cf/aakkk/e13m)
+
+### [看中国高速入口](https://h8.aaooe.cf/aakkk/e11m)
+
+### [美国之音高速入口](https://h8.aaooe.cf/aakkk/e18m)
 
 
 
