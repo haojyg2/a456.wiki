@@ -18,23 +18,24 @@ Welcome to the e wiki!
 
 
 
-### [动态网加密入口](https://h7.oooa2.ga/jyg/e444r)
+### [动态网加密入口](https://h7.oooa5.tk/jyg/e444r)
 
-### [无界网加密入口](https://h7.oooa2.ga/afff/n12r)
+### [无界网加密入口](https://h7.oooa5.tk/afff/n12r)
 
-### [新唐人高速入口](https://h7.oooa2.ga/mmmg/e5n)
+### [新唐人高速入口](https://h7.oooa5.tk/mmmg/e5n)
 
-### [大纪元高速入口](https://h7.oooa2.ga/yyyyy/e7n)
+### [大纪元高速入口](https://h7.oooa5.tk/yyyyy/e7n)
 
-### [退党网高速入口](https://h7.oooa2.ga/aakkk/e8m)
+### [退党网高速入口](https://h7.oooa5.tk/aakkk/e8m)
 
-### [明慧网高速入口](https://h7.oooa2.ga/aakkk/e3m)
+### [明慧网高速入口](https://h7.oooa5.tk/aakkk/e3m)
 
-### [阿波罗高速入口](https://h7.oooa2.ga/aakkk/e13m)
+### [阿波罗高速入口](https://h7.oooa5.tk/aakkk/e13m)
 
-### [看中国高速入口](https://h7.oooa2.ga/aakkk/e11m)
+### [看中国高速入口](https://h7.oooa5.tk/aakkk/e11m)
 
-### [美国之音高速入口](https://h7.oooa2.ga/aakkk/e18m)
+### [美国之音高速入口](https://h7.oooa5.tk/aakkk/e18m)
+
 
 
 
