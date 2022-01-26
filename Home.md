@@ -18,7 +18,7 @@ Welcome to the e wiki!
 
 
 
-### [聚缘阁禁闻导航](https://d4.lian.workers.dev)
+### [聚缘阁禁闻导航](https://dh25.f32.workers.dev)
 
 ### [动态网加密入口](https://h7.oooa5.cf/e444r)
 
