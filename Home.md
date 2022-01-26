@@ -18,23 +18,25 @@ Welcome to the e wiki!
 
 
 
-### [动态网加密入口](https://er4.oooa7.cf/jyg/e444r)
+### [聚缘阁禁闻导航](https://d4.lian.workers.dev)
 
-### [无界网加密入口](https://er4.oooa7.cf/afff/n12r)
+### [动态网加密入口](https://h7.oooa5.cf/e444r)
 
-### [新唐人高速入口](https://er4.oooa7.cf/mmmg/e5n)
+### [无界网加密入口](https://147.oooa9.cf/afff/n12r)
 
-### [大纪元高速入口](https://er4.oooa7.cf/yyyyy/e7n)
+### [新唐人高速入口](https://147.oooa9.cf/mmmg/e5n)
 
-### [退党网高速入口](https://er4.oooa7.cf/aakkk/e8m)
+### [大纪元高速入口](https://147.oooa9.cf/yyyyy/e7n)
 
-### [明慧网高速入口](https://er4.oooa7.cf/aakkk/e3m)
+### [退党网高速入口](https://147.oooa9.cf/aakkk/e8m)
 
-### [阿波罗高速入口](https://er4.oooa7.cf/aakkk/e13m)
+### [明慧网高速入口](https://147.oooa9.cf/aakkk/e3m)
 
-### [看中国高速入口](https://er4.oooa7.cf/aakkk/e11m)
+### [阿波罗高速入口](https://147.oooa9.cf/aakkk/e13m)
 
-### [美国之音高速入口](https://er4.oooa7.cf/aakkk/e18m)
+### [看中国高速入口](https://147.oooa9.cf/aakkk/e11m)
+
+### [美国之音高速入口](https://aa2.oooa4.tk/aakkk/e18m)
 
 
 
