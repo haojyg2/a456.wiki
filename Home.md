@@ -14,7 +14,7 @@ Welcome to the e wiki!
 
 ***
 
-## **广传真相得福报，聚缘阁恭祝大家新年快乐，万事如意！**![](http://19em1xf.7u.vhjy6.cf/fu1.gif)
+## **![](http://19em1xf.7u.vhjy6.cf/fu1.gif)广传真相得福报，聚缘阁恭祝大家新年快乐，万事如意！**
 
 
 
