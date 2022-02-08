@@ -18,23 +18,23 @@ Welcome to the e wiki!
 
 
 
-### [动态网加密入口](https://447.ngopp.ml/dwwe3/e444r)
+### [动态网加密入口](https://hao.domia.cf/dwwe3/e444r)
 
-### [无界网加密入口](https://447.ngopp.ml/afff/n12r)
+### [无界网加密入口](https://hao.domia.cf/afff/n12r)
 
-### [新唐人高速入口](https://447.ngopp.ml/mmmg/e5n)
+### [新唐人高速入口](https://hao.domia.cf/mmmg/e5n)
 
-### [大纪元高速入口](https://447.ngopp.ml/yyyyy/e7n)
+### [大纪元高速入口](https://hao.domia.cf/yyyyy/e7n)
 
-### [退党网高速入口](https://447.ngopp.ml/aakkk/e8m)
+### [退党网高速入口](https://hao.domia.cf/aakkk/e8m)
 
-### [明慧网高速入口](https://447.ngopp.ml/aakkk/e3m)
+### [明慧网高速入口](https://hao.domia.cf/aakkk/e3m)
 
-### [阿波罗高速入口](https://447.ngopp.ml/aakkk/e13m)
+### [阿波罗高速入口](https://hao.domia.cf/aakkk/e13m)
 
-### [看中国高速入口](https://447.ngopp.ml/aakkk/e11m)
+### [看中国高速入口](https://hao.domia.cf/aakkk/e11m)
 
-### [美国之音高速入口](https://447.ngopp.ml/aakkk/e18m)
+### [美国之音高速入口](https://hao.domia.cf/aakkk/e18m)
 
 ***
 
