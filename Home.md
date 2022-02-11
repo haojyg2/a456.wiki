@@ -18,24 +18,23 @@ Welcome to the e wiki!
 
 
 
-### [动态网加密入口](https://hao.bacce.ga/dwwe3/e444r)
+### [动态网加密入口](https://hao.kooop.cf/dwoo/u444p)
 
-### [无界网加密入口](https://hao.bacce.ga/afff/n12r)
+### [无界网加密入口](https://hao.kooop.cf/abbbb/n12a)
 
-### [新唐人高速入口](https://hao.bacce.ga/mmmg/e5n)
+### [新唐人高速入口](https://hao.kooop.cf/mtttt/e5r)
 
-### [大纪元高速入口](https://hao.bacce.ga/yyyyy/e7n)
+### [大纪元高速入口](https://hao.kooop.cf/yyyyy/e7b)
 
-### [退党网高速入口](https://hao.bacce.ga/aakkk/e8m)
+### [退党网高速入口](https://hao.kooop.cf/aakkk/e8h)
 
-### [明慧网高速入口](https://hao.bacce.ga/aakkk/e3m)
+### [明慧网高速入口](https://hao.kooop.cf/aakkk/e3r)
 
-### [阿波罗高速入口](https://hao.bacce.ga/aakkk/e13m)
+### [阿波罗高速入口](https://hao.kooop.cf/aakkk/e13e)
 
-### [看中国高速入口](https://hao.bacce.ga/aakkk/e11m)
+### [看中国高速入口](https://hao.kooop.cf/aakkk/e11n)
 
-### [美国之音高速入口](https://hao.bacce.ga/aakkk/e18m)
-
+### [美国之音高速入口](https://hao.kooop.cf/aakkk/e18m)
 ***
 
 
