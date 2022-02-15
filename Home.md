@@ -18,23 +18,23 @@ Welcome to the e wiki!
 
 
 
-### [动态网加密入口](https://ha.kyyio.tk/dwoo/u444p)
+### [动态网加密入口](https://h9.nggtr.cf/dwoo/u444p)
 
-### [无界网加密入口](https://ha.kyyio.tk/abbbb/n12a)
+### [无界网加密入口](https://h9.nggtr.cf/abbbb/n12a)
 
-### [新唐人高速入口](https://ha.kyyio.tk/mtttt/e5r)
+### [新唐人高速入口](https://h9.nggtr.cf/mtttt/e5r)
 
-### [大纪元高速入口](https://ha.kyyio.tk/yyyyy/e7b)
+### [大纪元高速入口](https://h9.nggtr.cf/yyyyy/e7b)
 
-### [退党网高速入口](https://ha.kyyio.tk/aakkk/e8h)
+### [退党网高速入口](https://h9.nggtr.cf/aakkk/e8h)
 
-### [明慧网高速入口](https://ha.kyyio.tk/aakkk/e3r)
+### [明慧网高速入口](https://h9.nggtr.cf/aakkk/e3r)
 
-### [阿波罗高速入口](https://ha.kyyio.tk/aakkk/e13e)
+### [阿波罗高速入口](https://h9.nggtr.cf/aakkk/e13e)
 
-### [看中国高速入口](https://ha.kyyio.tk/aakkk/e11n)
+### [看中国高速入口](https://h9.nggtr.cf/aakkk/e11n)
 
-### [美国之音高速入口](https://ha.kyyio.tk/aakkk/e18m)
+### [美国之音高速入口](https://h9.nggtr.cf/aakkk/e18m)
 
 ***
 
