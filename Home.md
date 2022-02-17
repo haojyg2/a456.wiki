@@ -18,23 +18,24 @@ Welcome to the e wiki!
 
 
 
-### [动态网加密入口](https://ad.hajak.ga/dwoo/u444p)
+### [动态网加密入口](https://q1.oiuhh.gq/dwoo/u444p)
 
-### [无界网加密入口](https://ad.hajak.ga/abbbb/n12a)
+### [无界网加密入口](https://q1.oiuhh.gq/abbbb/n12a)
 
-### [新唐人高速入口](https://ad.hajak.ga/mtttt/e5r)
+### [新唐人高速入口](https://q1.oiuhh.gq/mtttt/e5r)
 
-### [大纪元高速入口](https://ad.hajak.ga/yyyyy/e7b)
+### [大纪元高速入口](https://q1.oiuhh.gq/yyyyy/e7b)
 
-### [退党网高速入口](https://ad.hajak.ga/aakkk/e8h)
+### [退党网高速入口](https://q1.oiuhh.gq/aakkk/e8h)
 
-### [明慧网高速入口](https://ad.hajak.ga/aakkk/e3r)
+### [明慧网高速入口](https://q1.oiuhh.gq/aakkk/e3r)
 
-### [阿波罗高速入口](https://ad.hajak.ga/aakkk/e13e)
+### [阿波罗高速入口](https://q1.oiuhh.gq/aakkk/e13e)
 
-### [看中国高速入口](https://ad.hajak.ga/aakkk/e11n)
+### [看中国高速入口](https://q1.oiuhh.gq/aakkk/e11n)
 
-### [美国之音高速入口](https://ad.hajak.ga/aakkk/e18m)
+### [美国之音高速入口](https://q1.oiuhh.gq/aakkk/e18m)
+
 
 ***
 
