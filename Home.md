@@ -18,7 +18,7 @@ Welcome to the e wiki!
 一键点击，轻松翻墙。
 
 
-## [动态网加密入口](https://ha.byyyu.ml/dhott/u444p)
+### [动态网加密入口](https://ha.byyyu.ml/dhott/u444p)
 
 ### [无界网加密入口](https://ha.byyyu.ml/auuu/n12a)
 
