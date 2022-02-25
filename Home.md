@@ -18,23 +18,24 @@ Welcome to the e wiki!
 一键点击，轻松翻墙。
 
 
-### [动态网加密入口](https://h4.keyoo.cf/duutt/u4555p)
+### [动态网加密入口](https://2aa.jbcw2.ml/deett/u4555p)
 
-### [无界网加密入口](https://h4.keyoo.cf/abbru/r12a)
+### [无界网加密入口](https://2aa.jbcw2.ml/aeeu/r12a)
 
-### [新唐人高速入口](https://h4.keyoo.cf/morrt/rb5r)
+### [新唐人高速入口](https://2aa.jbcw2.ml/moeert/rb5r)
 
-### [大纪元高速入口](https://h4.keyoo.cf/yuup/r7e)
+### [大纪元高速入口](https://2aa.jbcw2.ml/yvvv/r7e)
 
-### [退党网高速入口](https://h4.keyoo.cf/akkkw/g8e)
+### [退党网高速入口](https://2aa.jbcw2.ml/akvvkw/g8e)
 
-### [明慧网高速入口](https://h4.keyoo.cf/urtb/n3b)
+### [明慧网高速入口](https://2aa.jbcw2.ml/uvvvb/n3b)
 
-### [阿波罗高速入口](https://h4.keyoo.cf/aso5p/o13a)
+### [阿波罗高速入口](https://2aa.jbcw2.ml/asvvvp/o13a)
 
-### [看中国高速入口](https://h4.keyoo.cf/aa5ker/b11n)
+### [看中国高速入口](https://2aa.jbcw2.ml/avvver/b11n)
 
-### [美国之音高速入口](https://h4.keyoo.cf/nn3kl/l18m)
+### [美国之音高速入口](https://2aa.jbcw2.ml/nnewwl/l18m)
+
 
 
 ***
