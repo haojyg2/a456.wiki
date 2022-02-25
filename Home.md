@@ -18,23 +18,23 @@ Welcome to the e wiki!
 一键点击，轻松翻墙。
 
 
-### [动态网加密入口](https://45.ebra6.gq/duutt/u444p)
+### [动态网加密入口](https://h4.keyoo.cf/duutt/u4555p)
 
-### [无界网加密入口](https://45.ebra6.gq/abbru/n12a)
+### [无界网加密入口](https://h4.keyoo.cf/abbru/r12a)
 
-### [新唐人高速入口](https://45.ebra6.gq/morrt/a5r)
+### [新唐人高速入口](https://h4.keyoo.cf/morrt/rb5r)
 
-### [大纪元高速入口](https://45.ebra6.gq/yuup/e7e)
+### [大纪元高速入口](https://h4.keyoo.cf/yuup/r7e)
 
-### [退党网高速入口](https://45.ebra6.gq/akkkw/e8e)
+### [退党网高速入口](https://h4.keyoo.cf/akkkw/g8e)
 
-### [明慧网高速入口](https://45.ebra6.gq/urtb/e3b)
+### [明慧网高速入口](https://h4.keyoo.cf/urtb/n3b)
 
-### [阿波罗高速入口](https://45.ebra6.gq/aso5p/e13a)
+### [阿波罗高速入口](https://h4.keyoo.cf/aso5p/o13a)
 
-### [看中国高速入口](https://45.ebra6.gq/aa5ker/y11n)
+### [看中国高速入口](https://h4.keyoo.cf/aa5ker/b11n)
 
-### [美国之音高速入口](https://45.ebra6.gq/nn3kl/e18m)
+### [美国之音高速入口](https://h4.keyoo.cf/nn3kl/l18m)
 
 
 ***
