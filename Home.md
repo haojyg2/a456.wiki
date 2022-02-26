@@ -18,23 +18,23 @@ Welcome to the e wiki!
 一键点击，轻松翻墙。
 
 
-### [动态网加密入口](https://haov.hmio5.cf/duutt/u444p)
+### [动态网加密入口](https://456.glne9.ga/deett/u45565p)
 
-### [无界网加密入口](https://haov.hmio5.cf/abbru/n12a)
+### [无界网加密入口](https://456.glne9.ga/aeeu/n12a)
 
-### [新唐人高速入口](https://haov.hmio5.cf/morrt/a5r)
+### [新唐人高速入口](https://456.glne9.ga/moeert/cb5r)
 
-### [大纪元高速入口](https://haov.hmio5.cf/yuup/e7e)
+### [大纪元高速入口](https://456.glne9.ga/yvvv/r7c)
 
-### [退党网高速入口](https://haov.hmio5.cf/akkkw/e8e)
+### [退党网高速入口](https://456.glne9.ga/akvvkw/g8c)
 
-### [明慧网高速入口](https://haov.hmio5.cf/urtb/e3b)
+### [明慧网高速入口](https://456.glne9.ga/uvvvb/n3c)
 
-### [阿波罗高速入口](https://haov.hmio5.cf/aso5p/e13a)
+### [阿波罗高速入口](https://456.glne9.ga/asvvvp/c13a)
 
-### [看中国高速入口](https://haov.hmio5.cf/aa5ker/y11n)
+### [看中国高速入口](https://456.glne9.ga/avvver/c11n)
 
-### [美国之音高速入口](https://haov.hmio5.cf/nn3kl/e18m)
+### [美国之音高速入口](https://456.glne9.ga/nnewwl/cl18m)
 
 
 ***
