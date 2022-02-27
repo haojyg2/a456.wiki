@@ -18,23 +18,23 @@ Welcome to the e wiki!
 一键点击，轻松翻墙。
 
 
-### [动态网加密入口](https://456.glne9.ga/deett/u45565p)
+### [动态网加密入口](https://hao.apioo.gq/duyytt/t444p)
 
-### [无界网加密入口](https://456.glne9.ga/aeeu/n12a)
+### [无界网加密入口](https://hao.apioo.gq/avvru/n12t)
 
-### [新唐人高速入口](https://456.glne9.ga/moeert/cb5r)
+### [新唐人高速入口](https://hao.apioo.gq/ooort/a5t)
 
-### [大纪元高速入口](https://456.glne9.ga/yvvv/r7c)
+### [大纪元高速入口](https://hao.apioo.gq/yeep/e7b)
 
-### [退党网高速入口](https://456.glne9.ga/akvvkw/g8c)
+### [退党网高速入口](https://hao.apioo.gq/akttw/w8e)
 
-### [明慧网高速入口](https://456.glne9.ga/uvvvb/n3c)
+### [明慧网高速入口](https://hao.apioo.gq/utttb/e3w)
 
-### [阿波罗高速入口](https://456.glne9.ga/asvvvp/c13a)
+### [阿波罗高速入口](https://hao.apioo.gq/aso5p/p13a)
 
-### [看中国高速入口](https://456.glne9.ga/avvver/c11n)
+### [看中国高速入口](https://hao.apioo.gq/aa5ker/p11n)
 
-### [美国之音高速入口](https://456.glne9.ga/nnewwl/cl18m)
+### [美国之音高速入口](https://hao.apioo.gq/nn3kl/y18m)
 
 
 ***
