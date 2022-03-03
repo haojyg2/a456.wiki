@@ -18,23 +18,23 @@ Welcome to the e wiki!
 一键点击，轻松翻墙。
 
 
-### [动态网加密入口](https://hao.baonj.cf/jjttt/u45565p)
+### [动态网加密入口](http://hao.baonj.cf/jjttt/u45565p)
 
-### [无界网加密入口](https://hao.baonj.cf/auuuu/r12a)
+### [无界网加密入口](http://hao.baonj.cf/auuuu/r12a)
 
-### [新唐人高速入口](https://hao.baonj.cf/vvvrt/r5r)
+### [新唐人高速入口](http://hao.baonj.cf/vvvrt/r5r)
 
-### [大纪元高速入口](https://hao.baonj.cf/yvee/b7c)
+### [大纪元高速入口](http://hao.baonj.cf/yvee/b7c)
 
-### [退党网高速入口](https://hao.baonj.cf/aeekw/b8c)
+### [退党网高速入口](http://hao.baonj.cf/aeekw/b8c)
 
-### [明慧网高速入口](https://hao.baonj.cf/uvnnb/n3c)
+### [明慧网高速入口](http://hao.baonj.cf/uvnnb/n3c)
 
-### [阿波罗高速入口](https://hao.baonj.cf/aaanp/c13a)
+### [阿波罗高速入口](http://hao.baonj.cf/aaanp/c13a)
 
-### [看中国高速入口](https://hao.baonj.cf/accer/c11n)
+### [看中国高速入口](http://hao.baonj.cf/accer/c11n)
 
-### [美国之音高速入口](https://hao.baonj.cf/noewwl/t18m)
+### [美国之音高速入口](http://hao.baonj.cf/noewwl/t18m)
 
 
 
