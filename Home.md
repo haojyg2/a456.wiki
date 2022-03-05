@@ -18,23 +18,24 @@ Welcome to the e wiki!
 一键点击，轻松翻墙。
 
 
-### [动态网加密入口](https://1233.nfbp7.cf/vvvvtt/t444p)
+### [动态网加密入口](https://33a.faget.cf/jjcbc/u45565p)
 
-### [无界网加密入口](https://1233.nfbp7.cf/bzzzu/n12t)
+### [无界网加密入口](https://33a.faget.cf/yybbb/r12a)
 
-### [新唐人高速入口](https://1233.nfbp7.cf/occct/a5t)
+### [新唐人高速入口](https://33a.faget.cf/ccmmm/r5r)
 
-### [大纪元高速入口](https://1233.nfbp7.cf/vrrre/e7b)
+### [大纪元高速入口](https://33a.faget.cf/ymmm/b7c)
 
-### [退党网高速入口](https://1233.nfbp7.cf/rrrrc/w8e)
+### [退党网高速入口](https://33a.faget.cf/ffwww/b8c)
 
-### [明慧网高速入口](https://1233.nfbp7.cf/rrrebb/e3w)
+### [明慧网高速入口](https://33a.faget.cf/cgggff/n3c)
 
-### [阿波罗高速入口](https://1233.nfbp7.cf/uuuus/p13a)
+### [阿波罗高速入口](https://33a.faget.cf/ccceee/c13a)
 
-### [看中国高速入口](https://1233.nfbp7.cf/uuuur/p11n)
+### [看中国高速入口](https://33a.faget.cf/nnnqqq/c11n)
 
-### [美国之音高速入口](https://1233.nfbp7.cf/uuuug/y18m)
+### [美国之音高速入口](https://33a.faget.cf/ccmml/t18m)
+
 
 
 
