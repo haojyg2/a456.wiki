@@ -18,23 +18,23 @@ Welcome to the e wiki!
 一键点击，轻松翻墙。
 
 
-### [动态网加密入口](https://33a.faget.cf/jjcbc/u45565p)
+### [动态网加密入口](https://aas.naeyu.gq/jjcbc/u45565p)
 
-### [无界网加密入口](https://33a.faget.cf/yybbb/r12a)
+### [无界网加密入口](https://aas.naeyu.gq/yybbb/r12a)
 
-### [新唐人高速入口](https://33a.faget.cf/ccmmm/r5r)
+### [新唐人高速入口](https://aas.naeyu.gq/ccmmm/r5r)
 
-### [大纪元高速入口](https://33a.faget.cf/ymmm/b7c)
+### [大纪元高速入口](https://aas.naeyu.gq/ymmm/b7c)
 
-### [退党网高速入口](https://33a.faget.cf/ffwww/b8c)
+### [退党网高速入口](https://aas.naeyu.gq/ffwww/b8c)
 
-### [明慧网高速入口](https://33a.faget.cf/cgggff/n3c)
+### [明慧网高速入口](https://aas.naeyu.gq/cgggff/n3c)
 
-### [阿波罗高速入口](https://33a.faget.cf/ccceee/c13a)
+### [阿波罗高速入口](https://aas.naeyu.gq/ccceee/c13a)
 
-### [看中国高速入口](https://33a.faget.cf/nnnqqq/c11n)
+### [看中国高速入口](https://aas.naeyu.gq/nnnqqq/c11n)
 
-### [美国之音高速入口](https://33a.faget.cf/ccmml/t18m)
+### [美国之音高速入口](https://aas.naeyu.gq/ccmml/t18m)
 
 
 
