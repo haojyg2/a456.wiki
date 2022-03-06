@@ -18,23 +18,23 @@ Welcome to the e wiki!
 一键点击，轻松翻墙。
 
 
-### [动态网加密入口](https://hhj.ds333.tk/vvvvtt/t444p)
+### [动态网高速入口](https://55f.frtty.ml/crru/y444p)
 
-### [无界网加密入口](https://hhj.ds333.tk/bzzzu/n12t)
+### [无界网高速入口](https://55f.frtty.ml/aauuu/u12t)
 
-### [新唐人高速入口](https://hhj.ds333.tk/occct/a5t)
+### [新唐人高速入口](https://55f.frtty.ml/xxkkk/u5t)
 
-### [大纪元高速入口](https://hhj.ds333.tk/vrrre/e7b)
+### [大纪元高速入口](https://55f.frtty.ml/xxyyy/d7t)
 
-### [退党网高速入口](https://hhj.ds333.tk/rrrrc/w8e)
+### [退党网高速入口](https://55f.frtty.ml/xxee/d8t)
 
-### [明慧网高速入口](https://hhj.ds333.tk/rrrebb/e3w)
+### [明慧网高速入口](https://55f.frtty.ml/xxwww/d3e)
 
-### [阿波罗高速入口](https://hhj.ds333.tk/uuuus/p13a)
+### [阿波罗高速入口](https://55f.frtty.ml/xxoo/e13a)
 
-### [看中国高速入口](https://hhj.ds333.tk/uuuur/p11n)
+### [看中国高速入口](https://55f.frtty.ml/xxeee/a11n)
 
-### [美国之音高速入口](https://hhj.ds333.tk/uuuug/y18m)
+### [美国之音高速入口](https://55f.frtty.ml/xxyyy/a18m)
 
 
 
