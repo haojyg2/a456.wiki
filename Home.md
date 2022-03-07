@@ -18,23 +18,23 @@ Welcome to the e wiki!
 一键点击，轻松翻墙。
 
 
-### [动态网高速入口](https://55f.frtty.ml/crru/y444p)
+### [动态网高速入口](https://h55.domac.ga/jjcbc/u45565p)
 
-### [无界网高速入口](https://55f.frtty.ml/aauuu/u12t)
+### [无界网高速入口](https://h55.domac.ga/yybbb/r12a)
 
-### [新唐人高速入口](https://55f.frtty.ml/xxkkk/u5t)
+### [新唐人高速入口](https://h55.domac.ga/ccmmm/r5r)
 
-### [大纪元高速入口](https://55f.frtty.ml/xxyyy/d7t)
+### [大纪元高速入口](https://h55.domac.ga/ymmm/b7c)
 
-### [退党网高速入口](https://55f.frtty.ml/xxee/d8t)
+### [退党网高速入口](https://h55.domac.ga/ffwww/b8c)
 
-### [明慧网高速入口](https://55f.frtty.ml/xxwww/d3e)
+### [明慧网高速入口](https://h55.domac.ga/cgggff/n3c)
 
-### [阿波罗高速入口](https://55f.frtty.ml/xxoo/e13a)
+### [阿波罗高速入口](https://h55.domac.ga/ccceee/c13a)
 
-### [看中国高速入口](https://55f.frtty.ml/xxeee/a11n)
+### [看中国高速入口](https://h55.domac.ga/nnnqqq/c11n)
 
-### [美国之音高速入口](https://55f.frtty.ml/xxyyy/a18m)
+### [美国之音高速入口](https://h55.domac.ga/ccmml/t18m)
 
 
 
