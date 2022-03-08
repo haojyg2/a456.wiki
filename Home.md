@@ -18,23 +18,23 @@ Welcome to the e wiki!
 一键点击，轻松翻墙。
 
 
-### [动态网高速入口](https://hha.haoel.ga/jjcbc/u45565p)
+### [动态网高速入口](https://1q.hccce.tk/creee/y444p)
 
-### [无界网高速入口](https://hha.haoel.ga/yybbb/r12a)
+### [无界网高速入口](https://1q.hccce.tk/aauuu/u12t)
 
-### [新唐人高速入口](https://hha.haoel.ga/ccmmm/r5r)
+### [新唐人高速入口](https://1q.hccce.tk/yyyyk/u5t)
 
-### [大纪元高速入口](https://hha.haoel.ga/ymmm/b7c)
+### [大纪元高速入口](https://1q.hccce.tk/uuuuuy/d7t)
 
-### [退党网高速入口](https://hha.haoel.ga/ffwww/b8c)
+### [退党网高速入口](https://1q.hccce.tk/xxee/d8t)
 
-### [明慧网高速入口](https://hha.haoel.ga/cgggff/n3c)
+### [明慧网高速入口](https://1q.hccce.tk/xxwww/d3e)
 
-### [阿波罗高速入口](https://hha.haoel.ga/ccceee/c13a)
+### [阿波罗高速入口](https://1q.hccce.tk/xxoo/e13a)
 
-### [看中国高速入口](https://hha.haoel.ga/nnnqqq/c11n)
+### [看中国高速入口](https://1q.hccce.tk/xxeee/a11n)
 
-### [美国之音高速入口](https://hha.haoel.ga/ccmml/t18m)
+### [美国之音高速入口](https://1q.hccce.tk/xxyyy/a18m)
 
 
 
