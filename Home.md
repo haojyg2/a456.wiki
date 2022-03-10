@@ -18,23 +18,23 @@ Welcome to the e wiki!
 一键点击，轻松翻墙。
 
 
-### [动态网高速入口](https://haw.hygtr.cf/uuue/y444p)
+### [动态网高速入口](https://th.e343t.ga/creee/y444p)
 
-### [无界网高速入口](https://haw.hygtr.cf/rrruu/u12t)
+### [无界网高速入口](https://th.e343t.ga/acccuu/u12t)
 
-### [新唐人高速入口](https://haw.hygtr.cf/hhhyk/u5t)
+### [新唐人高速入口](https://th.e343t.ga/yyyyk/u5t)
 
-### [大纪元高速入口](https://haw.hygtr.cf/mmmuy/d7t)
+### [大纪元高速入口](https://th.e343t.ga/uuuuuy/d7t)
 
-### [退党网高速入口](https://haw.hygtr.cf/eeeee/d8t)
+### [退党网高速入口](https://th.e343t.ga/xxee/d8t)
 
-### [明慧网高速入口](https://haw.hygtr.cf/aaawww/d3e)
+### [明慧网高速入口](https://th.e343t.ga/xxwww/d67)
 
-### [阿波罗高速入口](https://haw.hygtr.cf/xxouuo/e13a)
+### [阿波罗高速入口](https://th.e343t.ga/xxoo/e13a)
 
-### [看中国高速入口](https://haw.hygtr.cf/xxooo/a11n)
+### [看中国高速入口](https://th.e343t.ga/xtte/a11n)
 
-### [美国之音高速入口](https://haw.hygtr.cf/tttyy/a18m)
+### [美国之音高速入口](https://th.e343t.ga/cccyy/a18m)
 
 
 
