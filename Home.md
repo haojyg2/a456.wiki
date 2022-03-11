@@ -18,24 +18,23 @@ Welcome to the e wiki!
 一键点击，轻松翻墙。
 
 
-### [动态网高速入口](https://hg.vaatt.tk/creee/t444p)
+### [动态网高速入口](https://h8.geegh.ga/creee/t444p)
 
-### [无界网高速入口](https://hg.vaatt.tk/acccuu/g12t)
+### [无界网高速入口](https://h8.geegh.ga/acccuu/g12t)
 
-### [新唐人高速入口](https://hg.vaatt.tk/ycccck/u5t)
+### [新唐人高速入口](https://h8.geegh.ga/ycccck/u5t)
 
-### [大纪元高速入口](https://hg.vaatt.tk/ucccuy/g7t)
+### [大纪元高速入口](https://h8.geegh.ga/ucccuy/g7t)
 
-### [退党网高速入口](https://hg.vaatt.tk/xxee/d8g)
+### [退党网高速入口](https://h8.geegh.ga/xxee/d8g)
 
-### [明慧网高速入口](https://hg.vaatt.tk/xxwww/d6g)
+### [明慧网高速入口](https://h8.geegh.ga/xxwww/d6g)
 
-### [阿波罗高速入口](https://hg.vaatt.tk/xxgoo/g13a)
+### [阿波罗高速入口](https://h8.geegh.ga/xxgoo/g13a)
 
-### [看中国高速入口](https://hg.vaatt.tk/xttge/g11n)
+### [看中国高速入口](https://h8.geegh.ga/xttge/g11n)
 
-### [美国之音高速入口](https://hg.vaatt.tk/ccgggy/g18m)
-
+### [美国之音高速入口](https://h8.geegh.ga/ccgggy/g18m)
 
 ***
 
