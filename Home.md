@@ -18,23 +18,23 @@ Welcome to the e wiki!
 一键点击，轻松翻墙。
 
 
-### [动态网高速入口](https://3q.421y.tk/creee/t444p)
+### [动态网高速入口](https://h9.aweee.cf/creee/y444p)
 
-### [无界网高速入口](https://3q.421y.tk/acccuu/g12t)
+### [无界网高速入口](https://h9.aweee.cf/anvuu/y12t)
 
-### [新唐人高速入口](https://3q.421y.tk/ycccck/u5t)
+### [新唐人高速入口](https://h9.aweee.cf/ycccck/m5t)
 
-### [大纪元高速入口](https://3q.421y.tk/ucccuy/g7t)
+### [大纪元高速入口](https://h9.aweee.cf/ucvvuy/m7t)
 
-### [退党网高速入口](https://3q.421y.tk/xxee/d8g)
+### [退党网高速入口](https://h9.aweee.cf/xeeee/d8m)
 
-### [明慧网高速入口](https://3q.421y.tk/xxwww/d6g)
+### [明慧网高速入口](https://h9.aweee.cf/xxwww/e6m)
 
-### [阿波罗高速入口](https://3q.421y.tk/xxgoo/g13a)
+### [阿波罗高速入口](https://h9.aweee.cf/xxgoo/m13a)
 
-### [看中国高速入口](https://3q.421y.tk/xttge/g11n)
+### [看中国高速入口](https://h9.aweee.cf/xttege/m11n)
 
-### [美国之音高速入口](https://3q.421y.tk/ccgggy/g18m)
+### [美国之音高速入口](https://h9.aweee.cf/cbbggy/m18m)
 
 
 ***
