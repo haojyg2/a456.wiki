@@ -18,23 +18,23 @@ Welcome to the e wiki!
 一键点击，轻松翻墙。
 
 
-### [动态网高速入口](https://e2.aotta.cf/cffee/u44774p)
+### [动态网高速入口](https://hy.cadeu.tk/rreee/y444p)
 
-### [无界网高速入口](https://e2.aotta.cf/accuu/u12t)
+### [无界网高速入口](https://hy.cadeu.tk/anttu/b12t)
 
-### [新唐人高速入口](https://e2.aotta.cf/jjjck/t5t)
+### [新唐人高速入口](https://hy.cadeu.tk/vvvaak/m5b)
 
-### [大纪元高速入口](https://e2.aotta.cf/uccvv/g7t)
+### [大纪元高速入口](https://hy.cadeu.tk/aaaauy/m7b)
 
-### [退党网高速入口](https://e2.aotta.cf/xxeew/d8g)
+### [退党网高速入口](https://hy.cadeu.tk/xnnnn/d8w)
 
-### [明慧网高速入口](https://e2.aotta.cf/xxaaaw/e6g)
+### [明慧网高速入口](https://hy.cadeu.tk/rrrrrw/w6m)
 
-### [阿波罗高速入口](https://e2.aotta.cf/xbbbb/e13a)
+### [阿波罗高速入口](https://hy.cadeu.tk/ggggoo/w13a)
 
-### [看中国高速入口](https://e2.aotta.cf/xttge/e11n)
+### [看中国高速入口](https://hy.cadeu.tk/xttege/w11n)
 
-### [美国之音高速入口](https://e2.aotta.cf/ccgggy/e18m)
+### [美国之音高速入口](https://hy.cadeu.tk/ccaaay/w18m)
 
 ***
 
