@@ -18,23 +18,24 @@ Welcome to the e wiki!
 一键点击，轻松翻墙。
 
 
-### [动态网高速入口](https://hy.cadeu.tk/rreee/y444p)
+### [动态网高速入口](https://t1.acuuo.tk/ccsd/u44774p)
 
-### [无界网高速入口](https://hy.cadeu.tk/anttu/b12t)
+### [无界网高速入口](https://t1.acuuo.tk/aaauu/u12t)
 
-### [新唐人高速入口](https://hy.cadeu.tk/vvvaak/m5b)
+### [新唐人高速入口](https://t1.acuuo.tk/jjcc/t5t)
 
-### [大纪元高速入口](https://hy.cadeu.tk/aaaauy/m7b)
+### [大纪元高速入口](https://t1.acuuo.tk/bbvv/g7t)
 
-### [退党网高速入口](https://hy.cadeu.tk/xnnnn/d8w)
+### [退党网高速入口](https://t1.acuuo.tk/xwww/d8g)
 
-### [明慧网高速入口](https://hy.cadeu.tk/rrrrrw/w6m)
+### [明慧网高速入口](https://t1.acuuo.tk/ggaaw/e6g)
 
-### [阿波罗高速入口](https://hy.cadeu.tk/ggggoo/w13a)
+### [阿波罗高速入口](https://t1.acuuo.tk/xnnn/e13a)
 
-### [看中国高速入口](https://hy.cadeu.tk/xttege/w11n)
+### [看中国高速入口](https://t1.acuuo.tk/xaaa/e11n)
 
-### [美国之音高速入口](https://hy.cadeu.tk/ccaaay/w18m)
+### [美国之音高速入口](https://t1.acuuo.tk/eeegy/e18m)
+
 
 ***
 
