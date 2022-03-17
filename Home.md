@@ -18,23 +18,24 @@ Welcome to the e wiki!
 一键点击，轻松翻墙。
 
 
-### [动态网高速入口](https://4.bacce.gq/ccssd/u44774p)
+### [动态网高速入口](https://56.aaece.gq/rreee/y444p)
 
-### [无界网高速入口](https://4.bacce.gq/sssuu/u12t)
+### [无界网高速入口](https://56.aaece.gq/anttu/b12t)
 
-### [新唐人高速入口](https://4.bacce.gq/jjsssc/t5t)
+### [新唐人高速入口](https://56.aaece.gq/vvvaak/m5b)
 
-### [大纪元高速入口](https://4.bacce.gq/bbvsv/g7t)
+### [大纪元高速入口](https://56.aaece.gq/aaaauy/m7b)
 
-### [退党网高速入口](https://4.bacce.gq/xssw/d8g)
+### [退党网高速入口](https://56.aaece.gq/xnnnn/d8w)
 
-### [明慧网高速入口](https://4.bacce.gq/ggaasw/e6g)
+### [明慧网高速入口](https://56.aaece.gq/rrrrrw/w6m)
 
-### [阿波罗高速入口](https://4.bacce.gq/xnnsn/e13a)
+### [阿波罗高速入口](https://56.aaece.gq/ggggoo/w13a)
 
-### [看中国高速入口](https://4.bacce.gq/xaasa/e11n)
+### [看中国高速入口](https://56.aaece.gq/xttege/w11n)
 
-### [美国之音高速入口](https://4.bacce.gq/ssssy/e18m)
+### [美国之音高速入口](https://56.aaece.gq/ccaaay/w18m)
+
 
 ***
 
