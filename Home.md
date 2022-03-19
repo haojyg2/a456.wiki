@@ -18,23 +18,23 @@ Welcome to the e wiki!
 一键点击，轻松翻墙。
 
 
-### [动态网高速入口](https://56.aaece.gq/rreee/y444p)
+### [动态网高速入口](https://ha.yovvb.ga/ccssd/u44774p)
 
-### [无界网高速入口](https://56.aaece.gq/anttu/b12t)
+### [无界网高速入口](https://ha.yovvb.ga/sssuu/u12t)
 
-### [新唐人高速入口](https://56.aaece.gq/vvvaak/m5b)
+### [新唐人高速入口](https://ha.yovvb.ga/jjsssc/t5t)
 
-### [大纪元高速入口](https://56.aaece.gq/aaaauy/m7b)
+### [大纪元高速入口](https://ha.yovvb.ga/bbvsv/g7t)
 
-### [退党网高速入口](https://56.aaece.gq/xnnnn/d8w)
+### [退党网高速入口](https://ha.yovvb.ga/xssw/d8g)
 
-### [明慧网高速入口](https://56.aaece.gq/rrrrrw/w6m)
+### [明慧网高速入口](https://ha.yovvb.ga/ggaasw/e6g)
 
-### [阿波罗高速入口](https://56.aaece.gq/ggggoo/w13a)
+### [阿波罗高速入口](https://ha.yovvb.ga/xnnsn/e13a)
 
-### [看中国高速入口](https://56.aaece.gq/xttege/w11n)
+### [看中国高速入口](https://ha.yovvb.ga/xaasa/e11n)
 
-### [美国之音高速入口](https://56.aaece.gq/ccaaay/w18m)
+### [美国之音高速入口](https://ha.yovvb.ga/ssssy/e18m)
 
 
 ***
