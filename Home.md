@@ -18,23 +18,24 @@ Welcome to the e wiki!
 一键点击，轻松翻墙。
 
 
-### [动态网高速入口](https://yocck.cf/ccssd/u44774p)
+### [动态网高速入口](https://5.macat.ga/ccssd/u44774p)
 
-### [无界网高速入口](https://yocck.cf/sssuu/u12t)
+### [无界网高速入口](https://5.macat.ga/sssuu/u12t)
 
-### [新唐人高速入口](https://yocck.cf/jjsssc/t5t)
+### [新唐人高速入口](https://5.macat.ga/jjsssc/t5t)
 
-### [大纪元高速入口](https://yocck.cf/bbvsv/g7t)
+### [大纪元高速入口](https://5.macat.ga/bbvsv/g7t)
 
-### [退党网高速入口](https://yocck.cf/xssw/d8g)
+### [退党网高速入口](https://5.macat.ga/xssw/d8g)
 
-### [明慧网高速入口](https://yocck.cf/ggaasw/e6g)
+### [明慧网高速入口](https://5.macat.ga/ggaasw/e3g)
 
-### [阿波罗高速入口](https://yocck.cf/xnnsn/e13a)
+### [阿波罗高速入口](https://5.macat.ga/xnnsn/e13a)
 
-### [看中国高速入口](https://yocck.cf/xaasa/e11n)
+### [看中国高速入口](https://5.macat.ga/xaasa/e11n)
 
-### [美国之音高速入口](https://yocck.cf/ssssy/e18m)
+### [美国之音高速入口](https://5.macat.ga/ssssy/e18m)
+
 
 
 ***
