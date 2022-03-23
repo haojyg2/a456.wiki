@@ -18,23 +18,23 @@ Welcome to the e wiki!
 一键点击，轻松翻墙。
 
 
-### [动态网高速入口](https://h5.opptk.ml/ccssd/u44774p)
+### [动态网高速入口](https://h.acbbr.tk/ccssd/u44774p)
 
-### [无界网高速入口](https://h5.opptk.ml/sssuu/u12t)
+### [无界网高速入口](https://h.acbbr.tk/sssuu/u12t)
 
-### [新唐人高速入口](https://h5.opptk.ml/jjsssc/t5t)
+### [新唐人高速入口](https://h.acbbr.tk/jjsssc/t5t)
 
-### [大纪元高速入口](https://h5.opptk.ml/bbvsv/g7t)
+### [大纪元高速入口](https://h.acbbr.tk/bbvsv/g7t)
 
-### [退党网高速入口](https://h5.opptk.ml/xssw/d8g)
+### [退党网高速入口](https://h.acbbr.tk/xssw/d8g)
 
-### [明慧网高速入口](https://h5.opptk.ml/ggaasw/e3g)
+### [明慧网高速入口](https://h.acbbr.tk/ggaasw/e3g)
 
-### [阿波罗高速入口](https://h5.opptk.ml/xnnsn/e13a)
+### [阿波罗高速入口](https://h.acbbr.tk/xnnsn/e13a)
 
-### [看中国高速入口](https://h5.opptk.ml/xaasa/e11n)
+### [看中国高速入口](https://h.acbbr.tk/xaasa/e11n)
 
-### [美国之音高速入口](https://h5.opptk.ml/ssssy/e18m)
+### [美国之音高速入口](https://h.acbbr.tk/ssssy/e18m)
 
 ***
 
