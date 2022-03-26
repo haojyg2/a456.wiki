@@ -18,23 +18,23 @@ Welcome to the e wiki!
 一键点击，轻松翻墙。
 
 
-### [动态网高速入口](https://ha.ppoiu.ga/rrrd/r44774p)
+### [动态网高速入口](https://hu.tuoo.ml/8888/r44774p)
 
-### [无界网高速入口](https://ha.ppoiu.ga/rrrr/b12t)
+### [无界网高速入口](https://hu.tuoo.ml/8888/b12t)
 
-### [新唐人高速入口](https://ha.ppoiu.ga/geeec/w5t)
+### [新唐人高速入口](https://hu.tuoo.ml/8888/w5t)
 
-### [大纪元高速入口](https://ha.ppoiu.ga/beeee/e7t)
+### [大纪元高速入口](https://hu.tuoo.ml/8888/e7t)
 
-### [退党网高速入口](https://ha.ppoiu.ga/xeeee/b8e)
+### [退党网高速入口](https://hu.tuoo.ml/8888/b8e)
 
-### [明慧网高速入口](https://ha.ppoiu.ga/geeee/b3e)
+### [明慧网高速入口](https://hu.tuoo.ml/8888/b3e)
 
-### [阿波罗高速入口](https://ha.ppoiu.ga/xwwww/t13e)
+### [阿波罗高速入口](https://hu.tuoo.ml/8888/t13e)
 
-### [看中国高速入口](https://ha.ppoiu.ga/xwwww/t11n)
+### [看中国高速入口](https://hu.tuoo.ml/8888/t11n)
 
-### [美国之音高速入口](https://ha.ppoiu.ga/ssssy/q18m)
+### [美国之音高速入口](https://hu.tuoo.ml/8888/q18m)
 
 ***
 
