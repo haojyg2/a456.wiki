@@ -20,23 +20,25 @@ Welcome to the e wiki!
 一键点击，轻松翻墙。
 
 
-### [动态网高速入口](https://he2.zbac2.gq/366698/u44774p)
+### [聚缘阁禁闻导航](https://abc.albertovallejo.com/kaac/j20e)
 
-### [无界网高速入口](https://he2.zbac2.gq/366698/u12t)
+### [动态网高速入口](https://abc.albertovallejo.com/aaae/e46544p)
 
-### [新唐人高速入口](https://he2.zbac2.gq/366698/t5t)
+### [无界网高速入口](https://abc.albertovallejo.com/aaae/u12r)
 
-### [大纪元高速入口](https://he2.zbac2.gq/366698/g7t)
+### [新唐人高速入口](https://abc.albertovallejo.com/aaae/t5r)
 
-### [退党网高速入口](https://he2.zbac2.gq/366698/d8g)
+### [大纪元高速入口](https://abc.albertovallejo.com/aaae/r7t)
 
-### [明慧网高速入口](https://he2.zbac2.gq/366698/e3g)
+### [退党网高速入口](https://abc.albertovallejo.com/aaae/r8g)
 
-### [阿波罗高速入口](https://he2.zbac2.gq/366698/e13a)
+### [明慧网高速入口](https://abc.albertovallejo.com/aaae/r3g)
 
-### [看中国高速入口](https://he2.zbac2.gq/366698/e11n)
+### [阿波罗高速入口](https://abc.albertovallejo.com/aaae/e13w)
 
-### [美国之音高速入口](https://he2.zbac2.gq/366698/e18m)
+### [看中国高速入口](https://abc.albertovallejo.com/aaae/w11n)
+
+### [美国之音高速入口](https://abc.albertovallejo.com/aaae/w18m)
 
 
 ***
