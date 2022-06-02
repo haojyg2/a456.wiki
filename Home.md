@@ -20,6 +20,11 @@ Welcome to the e wiki!
 一键点击，轻松翻墙。
 
 
+### [聚缘阁视频网站](https://dik.si/jygdh)
+
+### [聚缘阁视频网站](https://dik.si/jygdh)
+
+
 ### [动态网高速入口](https://dik.si/333tz)
 
 ### [无界网高速入口](https://dik.si/333tz)
