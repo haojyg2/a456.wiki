@@ -20,28 +20,23 @@ Welcome to the e wiki!
 一键点击，轻松翻墙。
 
 
-### [聚缘阁视频网站](https://dik.si/jygdh)
+### [动态网高速入口](https://cut.webs.com.gt/33t)
 
-### [聚缘阁视频网站](https://dik.si/jygdh)
+### [无界网高速入口](https://cut.webs.com.gt/33t)
 
+### [新唐人高速入口](https://cut.webs.com.gt/33t)
 
-### [动态网高速入口](https://dik.si/333tz)
+### [大纪元高速入口](https://cut.webs.com.gt/33t)
 
-### [无界网高速入口](https://dik.si/333tz)
+### [退党网高速入口](https://cut.webs.com.gt/33t)
 
-### [新唐人高速入口](https://dik.si/333tz)
+### [明慧网高速入口](https://cut.webs.com.gt/33t)
 
-### [大纪元高速入口](https://dik.si/333tz)
+### [阿波罗高速入口](https://cut.webs.com.gt/33t)
 
-### [退党网高速入口](https://dik.si/333tz)
+### [看中国高速入口](https://cut.webs.com.gt/33t)
 
-### [明慧网高速入口](https://dik.si/333tz)
-
-### [阿波罗高速入口](https://dik.si/333tz)
-
-### [看中国高速入口](https://dik.si/333tz)
-
-### [美国之音高速入口](https://dik.si/333tz)
+### [美国之音高速入口](https://cut.webs.com.gt/33t)
 
 
 
