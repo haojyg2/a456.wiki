@@ -21,25 +21,25 @@ Welcome to the e wiki!
 
 
 
-### [聚缘阁禁闻导航](https://3243d2.swera.ml/25588/j20e)
+### [聚缘阁禁闻导航](https://cut.gt/33t)
 
-### [动态网高速入口](https://324d32.swera.ml/32654/u44774p)
+### [动态网高速入口](https://cut.gt/33t)
 
-### [无界网高速入口](https://3d2432.swera.ml/32654/u12t)
+### [无界网高速入口](https://cut.gt/33t)
 
-### [新唐人高速入口](https://3243d2.swera.ml/32654/t5t)
+### [新唐人高速入口](https://cut.gt/33t)
 
-### [大纪元高速入口](https://32432c.swera.ml/32654/g7t)
+### [大纪元高速入口](https://cut.gt/33t)
 
-### [退党网高速入口](https://32432n.swera.ml/32654/d8g)
+### [退党网高速入口](https://cut.gt/33t)
 
-### [明慧网高速入口](https://3243n2.swera.ml/32654/e3g)
+### [明慧网高速入口](https://cut.gt/33t)
 
-### [阿波罗高速入口](https://32432n.swera.ml/32654/e13a)
+### [阿波罗高速入口](https://cut.gt/33t)
 
-### [看中国高速入口](https://32432n.swera.ml/32654/e11n)
+### [看中国高速入口](https://cut.gt/33t)
 
-### [美国之音高速入口](https://324n32.swera.ml/32654/e18m)
+### [美国之音高速入口](https://cut.gt/33t)
 
 ***
 
