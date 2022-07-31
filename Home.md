@@ -21,7 +21,7 @@ Welcome to the e wiki!
 
 
 
-### [聚缘阁禁闻导航](https://x3.cx/3-dtw)
+### [聚缘阁禁闻导航](https://cut.tw/d-xtr)
 
 ### [动态网高速入口](https://x3.cx/3-dtw)
 
