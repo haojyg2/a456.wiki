@@ -21,9 +21,9 @@ Welcome to the e wiki!
 
 
 
-### [聚缘阁视频网站](https://cut.tn/jyg666)
+### [聚缘阁视频网站](https://lihi2.cc/5BSu9)
 
-### [聚缘阁禁闻导航](https://cut.tn/jyg666)
+### [聚缘阁禁闻导航](https://lihi2.cc/5BSu9)
 
 ### [动态网高速入口](https://cut.tn/jyg666)
 
